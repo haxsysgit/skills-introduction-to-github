@@ -26,6 +26,10 @@
 *.sql
 *.sqlite
 
+# Notes app data #
+##################
+notes.json
+
 # OS generated files #
 ######################
 .DS_Store
